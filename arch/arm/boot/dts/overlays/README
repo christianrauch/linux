@@ -4568,7 +4568,8 @@ Params: pin                     Output pin (default 18) - see table
 
 Name:   pwm-4chan
 Info:   Enable all four RP1 PWM0 outputs on GPIO 12, 13, 18, 19
-Load:   dtoverlay=pwm-4chan
+Load:   dtoverlay=pwm-4chan,<param>=<val>
+Params: clock                   PWM clock frequency (default 50000000)
 
 
 Name:   pwm-fan

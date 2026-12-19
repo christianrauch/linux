@@ -26,4 +26,8 @@
 			status = "okay";
 		};
 	};
+
+	__overrides__ {
+		clock = <&frag1>, "assigned-clock-rates:0";
+	};
 };
